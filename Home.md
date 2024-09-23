@@ -1,7 +1,8 @@
 Welcome to the 41013-Robotics---Lab-Assignment-2-24837546 wiki!
 
-This is our progress so far:
- **Remember to maintain regular code commits and adhere to coding standards throughout the project.**
+This is our progress so far. If we take this step by step, we'll eventually get to where we want to be!:
+ 
+**Remember to maintain regular code commits and adhere to coding standards throughout the project.**
 1. [x] Form a group of 2-3 students
 2. [x] Choose a pick-and-place application outside of traditional factory settings
 3. [x] Select one existing robot arm from the Robotics Toolbox
