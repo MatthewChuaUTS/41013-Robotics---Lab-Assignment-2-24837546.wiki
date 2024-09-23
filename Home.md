@@ -17,21 +17,21 @@ This is our progress so far. If we take this step by step, we'll eventually get 
    - [ ] Cartesian movements
 10. [ ] Incorporate a functional e-stop (simulated and real)
 11. [ ] Add safety features to the simulated environment:
-   - [ ] Barriers
-   - [ ] Warning signs/lights/sirens
-12. [ ] Implement collision detection and avoidance
-13. [ ] Set up a code repository (preferably GitHub) for the project
-14. [ ] Complete and submit the Week 7 Proposal:
+	   - [ ] Barriers
+	   - [ ] Warning signs/lights/sirens
+1. [ ] Implement collision detection and avoidance
+2. [ ] Set up a code repository (preferably GitHub) for the project
+3. [ ] Complete and submit the Week 7 Proposal:
     - [ ] Discuss with lead tutors
     - [ ] Submit details via Google Form
-15. [ ] Update and improve individual SWMS and Risk Assessment from Assignment 1
-16. [ ] Create a 1-minute promotional video for Week 11 submission
-17. [ ] Develop the final system demonstration:
+4. [ ] Update and improve individual SWMS and Risk Assessment from Assignment 1
+5. [ ] Create a 1-minute promotional video for Week 11 submission
+6. [ ] Develop the final system demonstration:
     - [ ] Integrate two robot arms
     - [ ] Implement path planning
     - [ ] Add collision avoidance
     - [ ] Incorporate real robot functionality
-18. [ ] Create the 3-minute final video showcasing the project
-19. [ ] Prepare for the final individual code viva
-20. [ ] Optional: Incorporate additional hardware or RGB-D sensor data for bonus marks
-21. [ ] Complete final group member peer feedback via Spark+
+7. [ ] Create the 3-minute final video showcasing the project
+8. [ ] Prepare for the final individual code viva
+9. [ ] Optional: Incorporate additional hardware or RGB-D sensor data for bonus marks
+10. [ ] Complete final group member peer feedback via Spark+
